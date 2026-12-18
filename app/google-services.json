@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "647420723710",
+    "project_id": "wakeway-ai-f5799",
+    "storage_bucket": "wakeway-ai-f5799.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647420723710:android:028f9bb7e6c61a3f9700af",
+        "android_client_info": {
+          "package_name": "com.yeshwanth.wakewayai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "647420723710-g6jlou71q5d9fpjahel3g7aou8nhkgr8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yeshwanth.wakewayai",
+            "certificate_hash": "5a7eb93bb03ba298cce3749b7c9fd14a9e14a388"
+          }
+        },
+        {
+          "client_id": "647420723710-ktaon1v9h2o7id17qpp60tvduvr3dm8f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcE1DxzKuqzP8kbGyd6YSyuWJEhrhmqgk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "647420723710-ktaon1v9h2o7id17qpp60tvduvr3dm8f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

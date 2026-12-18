@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================================= -->
+    <!-- WAKEWAY AI DARK THEME                                     -->
+    <!-- ========================================================= -->
+
+    <color name="divider_color">#26304A</color>
+
+    <!-- Background -->
+    <color name="bg_primary">#0A0E1A</color>
+    <color name="bg_secondary">#0F1628</color>
+    <color name="bg_card">#141B2D</color>
+    <color name="bg_card_stroke">#1E2A45</color>
+
+    <!-- Accent -->
+    <color name="accent_blue">#2979FF</color>
+    <color name="accent_blue_light">#448AFF</color>
+    <color name="accent_purple">#7C4DFF</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_glow">#1A3A6B</color>
+
+    <!-- Microphone -->
+    <color name="mic_center">#1565C0</color>
+    <color name="mic_ring1">#1A237E40</color>
+    <color name="mic_ring2">#1A237E20</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#546E7A</color>
+    <color name="text_accent">#448AFF</color>
+
+    <!-- Quick Cards -->
+    <color name="card_destination">#1A237E</color>
+    <color name="card_transport">#0D47A1</color>
+    <color name="card_nearby">#1B5E20</color>
+    <color name="card_safety">#B71C1C</color>
+
+    <!-- System -->
+    <color name="status_bar">#0A0E1A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

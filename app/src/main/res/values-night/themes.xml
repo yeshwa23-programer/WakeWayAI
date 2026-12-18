@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.WakeWayAI"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSurface">@color/bg_secondary</item>
+
+        <item name="android:windowBackground">
+            @color/bg_primary
+        </item>
+
+        <item name="android:statusBarColor">
+            @color/status_bar
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/bg_primary
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+    </style>
+
+
+    <style
+        name="Theme.WakeWayAI.Splash"
+        parent="Theme.WakeWayAI">
+
+        <item name="android:windowFullscreen">
+            true
+        </item>
+
+    </style>
+
+</resources>

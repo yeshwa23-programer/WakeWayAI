@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================================================== -->
+    <!-- APP -->
+    <!-- ===================================================== -->
+
+    <string name="app_name">WakeWay AI</string>
+
+
+    <!-- ===================================================== -->
+    <!-- SPLASH -->
+    <!-- ===================================================== -->
+
+    <string name="splash_percent">%1$d%%</string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOGIN / REGISTER -->
+    <!-- ===================================================== -->
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="google_sign_in">Sign in with Google</string>
+
+    <string name="default_web_client_id">REPLACE_WITH_YOUR_WEB_CLIENT_ID</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+
+    <string name="error">Error</string>
+
+    <string name="loading">Loading...</string>
+
+
+    <!-- ===================================================== -->
+    <!-- HOME -->
+    <!-- ===================================================== -->
+
+    <string name="home">Home</string>
+
+    <string name="home_title">
+        Your Intelligent Travel Companion
+    </string>
+
+    <string name="home_subtitle">
+        We guide you when you lose your way
+    </string>
+
+    <string name="tap_to_talk">Tap to Talk</string>
+
+    <string name="listening">Listening...</string>
+
+    <string name="speak_now">Speak now</string>
+
+    <string name="speak_languages">
+        Speak in Tamil, Tanglish or English
+    </string>
+
+    <string name="ai_greeting">
+        Hi! I am WakeWay AI. How can I help you today?
+    </string>
+
+    <string name="voice_not_available">
+        Voice recognition is not available
+    </string>
+
+    <string name="voice_command_received">
+        Voice command received
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- QUICK ACCESS -->
+    <!-- ===================================================== -->
+
+    <string name="quick_access">Quick Access</string>
+
+    <string name="destination">Destination</string>
+
+    <string name="transport">Transport</string>
+
+    <string name="nearby">Nearby</string>
+
+    <string name="safety">Safety</string>
+
+    <string name="chat">AI Chat</string>
+
+    <string name="map">Map</string>
+
+    <string name="more">More</string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOCATION -->
+    <!-- ===================================================== -->
+
+    <string name="current_location">Current Location</string>
+
+    <string name="location_services">
+        Location Services
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- TRANSPORT -->
+    <!-- ===================================================== -->
+
+    <string name="transport_searching">
+        Searching for transport...
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- SAFETY -->
+    <!-- ===================================================== -->
+
+    <string name="safety_opening">
+        Opening Safety...
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROFILE -->
+    <!-- ===================================================== -->
+
+    <string name="profile">Profile</string>
+
+    <string name="edit_profile">Edit Profile</string>
+
+    <string name="account_information">
+        Account Information
+    </string>
+
+    <string name="account_type">
+        Account Type
+    </string>
+
+    <string name="wakeway_ai_user">
+        WakeWay AI User
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- SETTINGS -->
+    <!-- ===================================================== -->
+
+    <string name="settings">Settings</string>
+
+    <string name="settings_title">Settings</string>
+
+    <string name="notifications">Notifications</string>
+
+    <string name="voice_assistant">Voice Assistant</string>
+
+    <string name="dark_mode">Dark Mode</string>
+
+    <string name="language">Language</string>
+
+    <string name="help_support">Help &amp; Support</string>
+
+
+    <!-- ===================================================== -->
+    <!-- LANGUAGE -->
+    <!-- ===================================================== -->
+
+    <string name="language_english">English</string>
+
+    <string name="language_tamil">தமிழ்</string>
+
+    <string name="voice_language_hint">
+        Tamil / Tanglish / English
+    </string>
+
+    <string name="select_language">
+        Select Language
+    </string>
+
+    <string name="language_changed">
+        Language changed successfully
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- MENU -->
+    <!-- ===================================================== -->
+
+    <string name="menu_profile">Profile</string>
+
+    <string name="menu_settings">Settings</string>
+
+    <string name="menu_help">Help</string>
+
+    <string name="menu_logout">Logout</string>
+
+
+    <!-- ===================================================== -->
+    <!-- NAVIGATION -->
+    <!-- ===================================================== -->
+
+    <string name="nav_home">Home</string>
+
+    <string name="nav_chat">Chat</string>
+
+    <string name="nav_map">Map</string>
+
+    <string name="nav_more">More</string>
+
+
+    <!-- ===================================================== -->
+    <!-- HELP -->
+    <!-- ===================================================== -->
+
+    <string name="help">Help</string>
+
+    <string name="help_coming_soon">
+        Help feature coming soon
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- NOTIFICATIONS -->
+    <!-- ===================================================== -->
+
+    <string name="notifications_enabled">
+        Notifications enabled
+    </string>
+
+    <string name="notifications_disabled">
+        Notifications disabled
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- VOICE -->
+    <!-- ===================================================== -->
+
+    <string name="voice_enabled">
+        Voice assistant enabled
+    </string>
+
+    <string name="voice_disabled">
+        Voice assistant disabled
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOCATION SETTINGS -->
+    <!-- ===================================================== -->
+
+    <string name="location_enabled">
+        Location services enabled
+    </string>
+
+    <string name="location_disabled">
+        Location services disabled
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- SETTINGS ACTIONS -->
+    <!-- ===================================================== -->
+
+    <string name="save_changes">
+        Save Changes
+    </string>
+
+    <string name="saved_successfully">
+        Saved successfully
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOGOUT -->
+    <!-- ===================================================== -->
+
+    <string name="logout">Logout</string>
+
+    <string name="logout_success">
+        Logged out successfully
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- GENERAL -->
+    <!-- ===================================================== -->
+
+    <string name="cancel">Cancel</string>
+
+    <string name="ok">OK</string>
+
+    <string name="yes">Yes</string>
+
+    <string name="no">No</string>
+
+    <string name="back">Back</string>
+
+</resources>

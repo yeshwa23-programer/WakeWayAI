@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================================= -->
+    <!-- APP                                                        -->
+    <!-- ========================================================= -->
+
+    <string name="app_name">WakeWay AI</string>
+
+    <!-- ========================================================= -->
+    <!-- HOME                                                       -->
+    <!-- ========================================================= -->
+
+    <string name="home_title">WakeWay AI</string>
+    <string name="home_subtitle">உங்கள் புத்திசாலித்தனமான பயண துணை</string>
+
+    <string name="tap_to_talk">பேச தொடங்க அழுத்துங்கள்</string>
+    <string name="listening">கேட்கிறேன்...</string>
+
+    <string name="speak_now">இப்போது பேசுங்கள்...</string>
+    <string name="voice_language_hint">தமிழ் / Tanglish / English-ல் பேசுங்கள்</string>
+
+    <string name="current_location">தற்போதைய இருப்பிடம்</string>
+
+    <!-- ========================================================= -->
+    <!-- QUICK ACCESS                                               -->
+    <!-- ========================================================= -->
+
+    <string name="quick_access">விரைவு அணுகல்</string>
+
+    <string name="destination">இலக்கு</string>
+    <string name="transport">போக்குவரத்து</string>
+    <string name="nearby">அருகில்</string>
+    <string name="safety">பாதுகாப்பு</string>
+
+    <!-- ========================================================= -->
+    <!-- BOTTOM NAVIGATION                                          -->
+    <!-- ========================================================= -->
+
+    <string name="home">முகப்பு</string>
+    <string name="chat">அரட்டை</string>
+    <string name="map">வரைபடம்</string>
+    <string name="more">மேலும்</string>
+
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_chat">அரட்டை</string>
+    <string name="nav_map">வரைபடம்</string>
+    <string name="nav_more">மேலும்</string>
+
+    <!-- ========================================================= -->
+    <!-- AI                                                          -->
+    <!-- ========================================================= -->
+
+    <string name="ai_greeting">வணக்கம்! நான் WakeWay AI. உங்களுக்கு எப்படி உதவட்டும்?</string>
+
+    <string name="voice_command_received">நீங்கள் சொன்னது: %1$s</string>
+
+    <!-- ========================================================= -->
+    <!-- TRANSPORT                                                  -->
+    <!-- ========================================================= -->
+
+    <string name="transport_searching">போக்குவரத்து சேவைகளை தேடுகிறேன்...</string>
+
+    <!-- ========================================================= -->
+    <!-- SAFETY                                                     -->
+    <!-- ========================================================= -->
+
+    <string name="safety_opening">பாதுகாப்பு உதவியை திறக்கிறேன்...</string>
+
+    <!-- ========================================================= -->
+    <!-- PROFILE                                                    -->
+    <!-- ========================================================= -->
+
+    <string name="profile">சுயவிவரம்</string>
+    <string name="edit_profile">சுயவிவரத்தை திருத்து</string>
+    <string name="account_information">கணக்கு தகவல்</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="account_type">கணக்கு வகை</string>
+    <string name="wakeway_ai_user">WakeWay AI பயனர்</string>
+
+    <!-- ========================================================= -->
+    <!-- SETTINGS                                                   -->
+    <!-- ========================================================= -->
+
+    <string name="settings">அமைப்புகள்</string>
+    <string name="settings_title">அமைப்புகள்</string>
+
+    <string name="language">மொழி</string>
+    <string name="language_english">ஆங்கிலம்</string>
+    <string name="language_tamil">தமிழ்</string>
+
+    <string name="notifications">அறிவிப்புகள்</string>
+    <string name="voice_assistant">குரல் உதவியாளர்</string>
+    <string name="location_services">இருப்பிட சேவைகள்</string>
+    <string name="dark_mode">டார்க் மோட்</string>
+
+    <string name="save_changes">மாற்றங்களை சேமி</string>
+    <string name="saved_successfully">வெற்றிகரமாக சேமிக்கப்பட்டது</string>
+
+    <!-- ========================================================= -->
+    <!-- MENU                                                       -->
+    <!-- ========================================================= -->
+
+    <string name="help">உதவி</string>
+    <string name="logout">வெளியேறு</string>
+
+    <string name="menu_profile">சுயவிவரம்</string>
+    <string name="menu_settings">அமைப்புகள்</string>
+    <string name="menu_help">உதவி</string>
+    <string name="menu_logout">வெளியேறு</string>
+
+    <string name="help_coming_soon">உதவி மற்றும் ஆதரவு விரைவில் வரும்</string>
+    <string name="help_support">உதவி மற்றும் ஆதரவு விரைவில் வரும்</string>
+
+    <!-- ========================================================= -->
+    <!-- LOGOUT                                                     -->
+    <!-- ========================================================= -->
+
+    <string name="logout_success">வெற்றிகரமாக வெளியேறிவிட்டீர்கள்</string>
+
+    <!-- ========================================================= -->
+    <!-- VOICE                                                      -->
+    <!-- ========================================================= -->
+
+    <string name="voice_not_available">குரல் அறிதல் வசதி கிடைக்கவில்லை</string>
+
+    <!-- ========================================================= -->
+    <!-- LOGIN                                                      -->
+    <!-- ========================================================= -->
+
+    <string name="login">உள்நுழை</string>
+    <string name="register">பதிவு செய்க</string>
+    <string name="google_sign_in">Google மூலம் உள்நுழைக</string>
+
+    <!-- ========================================================= -->
+    <!-- FIREBASE / GOOGLE SIGN-IN                                  -->
+    <!-- ========================================================= -->
+
+    <string name="default_web_client_id">REPLACE_WITH_YOUR_WEB_CLIENT_ID</string>
+
+    <!-- ========================================================= -->
+    <!-- COMMON                                                     -->
+    <!-- ========================================================= -->
+
+    <string name="back">பின்செல்</string>
+    <string name="cancel">ரத்து செய்</string>
+    <string name="ok">சரி</string>
+    <string name="error">பிழை</string>
+    <string name="loading">ஏற்றுகிறது...</string>
+
+</resources>

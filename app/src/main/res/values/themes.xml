@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================= -->
+    <!-- MAIN WAKEWAY AI THEME -->
+    <!-- ========================================= -->
+
+    <style name="Theme.WakeWayAI"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/bg_primary</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+
+        <!-- Light status bar disabled -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Default text -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Accent -->
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryContainer">@color/bg_card</item>
+        <item name="colorSecondary">@color/accent_purple</item>
+        <item name="colorSecondaryContainer">@color/bg_card</item>
+
+        <!-- System -->
+        <item name="android:fontFamily">sans</item>
+
+        <!-- Disable default action bar -->
+        <item name="windowActionModeOverlay">true</item>
+
+    </style>
+
+
+    <!-- ========================================= -->
+    <!-- SPLASH THEME -->
+    <!-- ========================================= -->
+
+    <style name="Theme.WakeWayAI.Splash"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="android:windowBackground">@color/bg_primary</item>
+
+        <item name="android:statusBarColor">@color/bg_primary</item>
+
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+
+</resources>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+
+    <!-- ===================================================== -->
+    <!-- FULL SCREEN MAP -->
+    <!-- ===================================================== -->
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/journey_map_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+    <!-- ===================================================== -->
+    <!-- TOP STATUS -->
+    <!-- ===================================================== -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <TextView
+            android:id="@+id/tv_journey_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_quick_card"
+            android:gravity="center"
+            android:padding="15dp"
+            android:text="● Starting Journey..."
+            android:textColor="@android:color/white"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <!-- ===================================================== -->
+    <!-- BOTTOM JOURNEY CARD -->
+    <!-- ===================================================== -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_quick_card"
+        android:elevation="12dp"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+
+        <!-- CURRENT LOCATION -->
+
+        <TextView
+            android:id="@+id/tv_journey_current"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📍 Current Location&#10;Getting GPS location..."
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+
+        <!-- DESTINATION -->
+
+        <TextView
+            android:id="@+id/tv_journey_destination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:maxLines="3"
+            android:text="🎯 Destination"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+
+        <!-- DISTANCE -->
+
+        <TextView
+            android:id="@+id/tv_journey_distance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="📏 Distance remaining: Calculating..."
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+
+        <!-- ALERT -->
+
+        <TextView
+            android:id="@+id/tv_journey_alert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Wake-up alert: 500 m"
+            android:textColor="@color/accent_blue_light"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+
+        <!-- STOP -->
+
+        <Button
+            android:id="@+id/btn_stop_journey"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_send_button"
+            android:text="Stop Journey"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ========================================================= -->
+    <!-- INTERNET                                                  -->
+    <!-- ========================================================= -->
+
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <!-- ========================================================= -->
+    <!-- LOCATION                                                  -->
+    <!-- ========================================================= -->
+
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- ========================================================= -->
+    <!-- MICROPHONE                                                -->
+    <!-- ========================================================= -->
+
+    <uses-permission
+        android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- ========================================================= -->
+    <!-- FOREGROUND LOCATION SERVICE                               -->
+    <!-- ========================================================= -->
+
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <!-- ========================================================= -->
+    <!-- NOTIFICATIONS                                             -->
+    <!-- ========================================================= -->
+
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission
+        android:name="android.permission.VIBRATE" />
+
+    <!-- ========================================================= -->
+    <!-- APPLICATION                                               -->
+    <!-- ========================================================= -->
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WakeWayAI">
+
+        <!-- ===================================================== -->
+        <!-- SPLASH SCREEN                                         -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WakeWayAI.Splash">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+        <!-- ===================================================== -->
+        <!-- LOGIN                                                  -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- REGISTER                                               -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- MAIN HOME                                              -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- NOTIFICATIONS                                          -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- CHAT                                                   -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- ===================================================== -->
+        <!-- SETTINGS                                               -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- PROFILE                                                -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- EDIT PROFILE                                           -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ===================================================== -->
+        <!-- DESTINATION                                            -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".DestinationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ===================================================== -->
+        <!-- FULL SCREEN MAP                                        -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".MapFullScreenActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- ===================================================== -->
+        <!-- JOURNEY TRACKING ACTIVITY                              -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".JourneyTrackingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ===================================================== -->
+        <!-- JOURNEY TRACKING FOREGROUND SERVICE                    -->
+        <!-- ===================================================== -->
+
+        <service
+            android:name=".JourneyTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- ===================================================== -->
+        <!-- NEARBY                                                 -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".NearbyActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- ===================================================== -->
+        <!-- SAFTEYACTIVITY                                               -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".SafetyActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- TRANSPORTACTIVITY                                              -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".TransportActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- MENUACTIVITY                                              -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false" />
+
+        <!-- ===================================================== -->
+        <!-- ABOUT US                                              -->
+        <!-- ===================================================== -->
+
+        <activity
+            android:name=".AboutUsActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
