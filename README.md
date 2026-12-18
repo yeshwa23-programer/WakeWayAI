@@ -1,5 +1,7 @@
 # 🚀 WakeWay AI
 
+[![JitPack](https://jitpack.io/v/yeshwa23-programer/WakeWayAI.svg)](https://jitpack.io/#yeshwa23-programer/WakeWayAI)
+
 **WakeWay AI** is an intelligent travel companion and destination wake-up alert application for Android. Built to guide users during commute and travel, WakeWay AI offers AI-powered assistance, destination tracking with location-aware proximity alarms, nearby services exploration, multimodal transport search, multilingual support (English, Tamil, Tanglish), and robust safety tools.
 
 ---
